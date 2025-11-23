@@ -43,11 +43,15 @@ Query แบบช่วง (Range Scan) จะเร็วที่สุดเ
 </ul>
 <h3 data-start="1151" data-end="1172"><strong data-start="1155" data-end="1172">ตัวอย่างที่ดี</strong></h3>
 <div class="_tableContainer_1rjym_1"><div tabindex="-1" class="group _tableWrapper_1rjym_13 flex w-fit flex-col-reverse">
+
+<!--StartFragment--><html><head></head><body>
 Table | Clustered Key | เหตุผล
 -- | -- | --
-pg.tbOrders | OrderDate | Query แบบช่วงเวลา
-heavy.tbLogData | LogTimestamp | Logs ค้นตามเวลาเป็นหลัก
-heavy.tbSalesFact | SaleDate | รองรับ partitioning
+pg.tbOrders | OrderDate | Query แบบช่วงเวลา (range) เป็นส่วนใหญ่
+heavy.tbLogData | LogTimestamp | Logs ค้นตามเวลาย้อนหลังเป็นหลัก
+heavy.tbSalesFact | SaleDate | รองรับ partitioning และใช้ filter ตามวันที่
+
+</body></html><!--EndFragment-->
 
 </div></div>
 <h3 data-start="1420" data-end="1446"><strong data-start="1424" data-end="1446">คอลัมน์ที่ไม่เหมาะ</strong></h3>
